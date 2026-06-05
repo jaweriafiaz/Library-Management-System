@@ -1,0 +1,6 @@
+*.o
+*.exe
+*.layout
+*.dev
+Makefile.win
+.vscode/
